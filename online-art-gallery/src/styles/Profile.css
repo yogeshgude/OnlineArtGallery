@@ -1,0 +1,66 @@
+.profile-container {
+  max-width: var(--container);
+  margin: clamp(1.5rem, 4vw, 3rem) auto;
+  padding: 0 1rem;
+}
+
+.profile-header {
+  align-items: center;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1.25rem;
+  padding-bottom: 1rem;
+}
+
+.profile-header h2 {
+  color: var(--ink);
+  font-size: clamp(1.8rem, 4vw, 2.7rem);
+  font-weight: 900;
+  margin: 0;
+}
+
+.profile-content {
+  background: rgba(255, 255, 255, 0.86);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: minmax(240px, 0.8fr) 1.2fr;
+  padding: 1rem;
+}
+
+.profile-section {
+  background: var(--bg-soft);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1rem;
+}
+
+.profile-section h3 {
+  color: var(--ink);
+  font-size: 1.15rem;
+  font-weight: 900;
+  margin-bottom: 1rem;
+}
+
+.edit-btn,
+.save-btn {
+  background: var(--accent-2);
+  border: 1px solid var(--accent-2);
+  border-radius: var(--radius-sm);
+  color: #fff;
+  font-weight: 850;
+  padding: 0.65rem 1rem;
+}
+
+.art-details {
+  padding: 0.9rem;
+}
+
+@media (max-width: 760px) {
+  .profile-content {
+    grid-template-columns: 1fr;
+  }
+}

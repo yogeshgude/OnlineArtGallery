@@ -1,0 +1,107 @@
+.navbar {
+  background: rgba(246, 241, 232, 0.92);
+  border-bottom: 1px solid var(--line);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  box-shadow: 0 10px 36px rgba(61, 43, 28, 0.08);
+  padding: 0.75rem 1rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar .container {
+  max-width: var(--container);
+}
+
+.navbar-brand {
+  color: var(--ink) !important;
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+
+.navbar-brand::before {
+  content: "";
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin-right: 0.65rem;
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  border-radius: 50%;
+  box-shadow: 13px 0 0 var(--accent-3);
+  vertical-align: -1px;
+}
+
+.navbar-brand:hover {
+  color: var(--accent-dark) !important;
+}
+
+.navbar-nav {
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.nav-link {
+  color: var(--ink-soft) !important;
+  border-radius: var(--radius-sm);
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin: 0;
+  padding: 0.55rem 0.8rem !important;
+  transition: background 180ms ease, color 180ms ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  background: rgba(177, 78, 47, 0.1);
+  color: var(--accent-dark) !important;
+}
+
+.logout-btn {
+  background: transparent;
+  border: 0;
+}
+
+.navbar-toggler {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  box-shadow: none !important;
+  padding: 0.45rem 0.65rem;
+}
+
+.navbar-toggler-icon {
+  background-image: none !important;
+  display: block;
+  height: 2px;
+  width: 22px;
+  background: var(--ink);
+  position: relative;
+}
+
+.navbar-toggler-icon::before,
+.navbar-toggler-icon::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  height: 2px;
+  width: 22px;
+  background: var(--ink);
+}
+
+.navbar-toggler-icon::before {
+  top: -6px;
+}
+
+.navbar-toggler-icon::after {
+  top: 6px;
+}
+
+@media (max-width: 992px) {
+  .navbar-collapse {
+    padding-top: 0.8rem;
+  }
+
+  .navbar-nav {
+    align-items: stretch;
+  }
+}

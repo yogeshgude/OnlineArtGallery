@@ -1,0 +1,20 @@
+.footer {
+  background: #241f1a;
+  color: rgba(255, 255, 255, 0.78);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 1.5rem 0;
+  text-align: center;
+}
+
+.footer p {
+  margin-bottom: 0.35rem;
+}
+
+.footer a {
+  color: #f3d5b5;
+  font-weight: 700;
+}
+
+.footer a:hover {
+  color: #fff;
+}

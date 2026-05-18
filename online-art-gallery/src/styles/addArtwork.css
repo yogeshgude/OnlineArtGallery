@@ -1,0 +1,61 @@
+.form-page {
+  min-height: 100vh;
+}
+
+.art-form {
+  max-width: 620px;
+}
+
+.art-form textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.image-upload {
+  margin: 0.4rem 0 1rem;
+}
+
+.upload-label {
+  align-items: center;
+  background: rgba(47, 111, 115, 0.06);
+  border: 1px dashed rgba(47, 111, 115, 0.42);
+  border-radius: var(--radius);
+  color: var(--ink-soft);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 1.5rem;
+  text-align: center;
+  transition: background 180ms ease, border-color 180ms ease;
+}
+
+.upload-label:hover {
+  background: rgba(47, 111, 115, 0.1);
+  border-color: var(--accent-2);
+}
+
+.upload-label input[type="file"] {
+  display: none;
+}
+
+.upload-text {
+  color: var(--ink);
+  font-weight: 850;
+}
+
+.upload-hint {
+  font-size: 0.86rem;
+}
+
+.preview-wrap {
+  margin-top: 1rem;
+}
+
+.preview-img {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  max-height: 260px;
+  object-fit: contain;
+  width: 100%;
+}

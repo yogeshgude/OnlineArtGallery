@@ -1,0 +1,228 @@
+.artworks-page {
+  max-width: var(--container);
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: clamp(2.5rem, 6vw, 4.5rem) 1.25rem;
+}
+
+.artworks-page h2 {
+  color: var(--ink);
+  font-size: clamp(2rem, 4vw, 3.3rem);
+  font-weight: 900;
+  letter-spacing: 0;
+  margin-bottom: 2rem;
+  text-align: left !important;
+}
+
+.artworks-page h2::after {
+  content: "A rotating salon of featured and artist-submitted work.";
+  color: var(--ink-soft);
+  display: block;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.7;
+  margin-top: 0.5rem;
+}
+
+.artworks-grid,
+.purchases-grid,
+.profile-art-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.25rem;
+}
+
+.artwork-card,
+.purchase-card,
+.profile-art-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: 0 14px 34px rgba(61, 43, 28, 0.08);
+  overflow: hidden;
+  position: relative;
+  transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+}
+
+.artwork-card:hover,
+.purchase-card:hover,
+.profile-art-card:hover {
+  border-color: rgba(177, 78, 47, 0.35);
+  box-shadow: 0 20px 48px rgba(61, 43, 28, 0.14);
+  transform: translateY(-4px);
+}
+
+.artwork-img-wrap {
+  aspect-ratio: 1 / 0.86;
+  overflow: hidden;
+  position: relative;
+}
+
+.artwork-card img,
+.purchase-card img,
+.profile-art-card img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  transition: transform 260ms ease;
+}
+
+.artwork-card:hover img,
+.purchase-card:hover img,
+.profile-art-card:hover img {
+  transform: scale(1.04);
+}
+
+.artwork-overlay {
+  align-items: center;
+  background: rgba(36, 31, 26, 0.5);
+  display: flex;
+  gap: 0.6rem;
+  inset: 0;
+  justify-content: center;
+  opacity: 0;
+  position: absolute;
+  transition: opacity 180ms ease;
+}
+
+.artwork-card:hover .artwork-overlay {
+  opacity: 1;
+}
+
+.btn-view,
+.btn-buy {
+  border-radius: var(--radius-sm);
+  font-size: 0.92rem;
+  font-weight: 800;
+  min-width: 84px;
+  padding: 0.65rem 0.9rem;
+}
+
+.btn-view {
+  background: #fff;
+  border: 1px solid #fff;
+  color: var(--ink);
+}
+
+.btn-view:hover {
+  background: var(--bg-soft);
+}
+
+.artwork-card-content,
+.art-details {
+  padding: 1rem;
+  text-align: left;
+}
+
+.artwork-card-content h5,
+.art-details h5,
+.purchase-card h3 {
+  color: var(--ink);
+  font-size: 1.08rem;
+  font-weight: 850;
+  margin: 0 0 0.35rem;
+}
+
+.artwork-card-content p,
+.purchase-card p,
+.art-details p {
+  color: var(--ink-soft);
+  margin: 0.25rem 0;
+}
+
+.artwork-price,
+.art-modal-details .price,
+.total {
+  color: var(--accent-dark);
+  font-weight: 850;
+}
+
+.art-modal-backdrop,
+.modal {
+  align-items: center;
+  background: rgba(36, 31, 26, 0.58);
+  display: flex;
+  inset: 0;
+  justify-content: center;
+  padding: 1rem;
+  position: fixed;
+  z-index: 2000;
+}
+
+.art-modal,
+.modal-content {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: 0 30px 80px rgba(36, 31, 26, 0.28);
+  max-width: 860px;
+  overflow: hidden;
+  position: relative;
+  width: min(94vw, 860px);
+}
+
+.art-modal {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.art-modal-image img {
+  height: 100%;
+  min-height: 420px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.art-modal-details {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.art-modal-details h3 {
+  font-size: 2rem;
+  font-weight: 900;
+  margin-bottom: 0.5rem;
+}
+
+.art-modal-details .artist,
+.art-modal-details .description {
+  color: var(--ink-soft);
+}
+
+.art-modal-close {
+  align-items: center;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  color: var(--ink);
+  display: flex;
+  height: 36px;
+  justify-content: center;
+  position: absolute;
+  right: 1rem;
+  top: 1rem;
+  width: 36px;
+  z-index: 1;
+}
+
+.gold-btn {
+  padding: 0.85rem 1rem;
+}
+
+@media (max-width: 760px) {
+  .artworks-grid,
+  .purchases-grid,
+  .profile-art-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .art-modal {
+    grid-template-columns: 1fr;
+  }
+
+  .art-modal-image img {
+    min-height: 260px;
+  }
+}
